@@ -23,6 +23,8 @@ from recbole.model.sequential_recommender.s3rec import S3Rec
 from recbole.model.sequential_recommender.sasrec import SASRec
 from recbole.model.sequential_recommender.sasreccpr import SASRecCPR
 from recbole.model.sequential_recommender.sasrecf import SASRecF
+from recbole.model.sequential_recommender.s2hyrec import S2HyRec
+from recbole.model.sequential_recommender.s2hyrec_v2 import S2HyRecV2
 from recbole.model.sequential_recommender.shan import SHAN
 from recbole.model.sequential_recommender.sine import SINE
 from recbole.model.sequential_recommender.srgnn import SRGNN

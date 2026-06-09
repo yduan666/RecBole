@@ -1,0 +1,24 @@
+embedding_size: 64              # (int) The embedding size of users and items.
+graph_num: 8                    # (int) The number of time-sliced user-item graphs.
+gnn_layer: 2                    # (int) The number of temporal graph propagation layers.
+att_layer: 4                    # (int) The number of sequence self-attention residual layers.
+num_attention_heads: 16         # (int) The number of attention heads.
+hyper_num: 512                  # (int) The number of latent hyperedges.
+hyper_layer: 3                  # (int) The number of FC residual layers in hypergraph propagation.
+alpha: 0.5                      # (float) The global-intent interpolation weight.
+ssl_weight: 0.1                 # (float) The weight of cross-view self-supervised loss.
+ssl_tau: 1.0                    # (float) The InfoNCE temperature.
+reg_weight: 0.00001             # (float) The L2 regularization weight.
+leaky: 0.5                      # (float) The negative slope of LeakyReLU.
+initializer_range: 0.02         # (float) The standard deviation for normal initialization.
+left_pad_sequence: True         # (bool) Whether to align RecBole right-padded sequences to S2HyRec-style left padding.
+loss_type: HINGE                # (str) The pairwise loss type. Range in ['HINGE', 'BPR'].
+pred_num: 5                     # (int) The range used by original random target-position sampling.
+s2hyrec_train_mode: original    # (str) Training mode. Range in ['original', 'recbole'].
+s2hyrec_train_user_num: 10000   # (int) Number of sampled users per epoch in original training mode.
+s2hyrec_train_sample_num: 40    # (int) Number of negative samples per sampled user.
+s2hyrec_eval_mode: recbole      # (str) Evaluation mode. Range in ['recbole', 'original'].
+s2hyrec_sequence_path: ~        # (str) Optional original S2HyRec sequence file for sampled evaluation.
+s2hyrec_tst_int_path: ~         # (str) Optional original S2HyRec tst_int file for sampled evaluation.
+s2hyrec_test_dict_path: ~       # (str) Optional original S2HyRec test_dict file for sampled evaluation.
+s2hyrec_test_size: 100          # (int) Candidate size for original sampled ranking evaluation.
