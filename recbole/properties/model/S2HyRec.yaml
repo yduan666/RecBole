@@ -1,0 +1,14 @@
+embedding_size: 64              # (int) The embedding size of users and items.
+graph_num: 3                    # (int) The number of time-sliced user-item graphs.
+gnn_layer: 1                    # (int) The number of graph propagation layers.
+att_layer: 1                    # (int) The number of self-attention layers for sequence dependency.
+num_attention_heads: 16         # (int) The number of attention heads.
+hyper_num: 256                  # (int) The number of latent hyperedges for user/item hypergraphs.
+alpha: 0.6                      # (float) The weight of global hypergraph embeddings in final embeddings.
+ssl_weight: 0.000001           # (float) The weight of temporal-global self-supervised loss.
+ssl_tau: 0.1                    # (float) The temperature of InfoNCE self-supervised loss.
+dropout_prob: 0.5               # (float) The dropout probability for embeddings, attention, hyperedges and graph edges.
+reg_weight: 0.01                # (float) The L2 regularization weight for batch embeddings.
+loss_type: HINGE                # (str) The pairwise loss type. Range in ['HINGE', 'BPR'].
+initializer_range: 0.02         # (float) The standard deviation for normal initialization.
+seq_mode: sum                   # (str) The sequence encoder mode. Range in ['sum', 'transformer'].
